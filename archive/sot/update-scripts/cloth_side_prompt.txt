@@ -1,0 +1,12 @@
+[붙인 그림 1장] 빈 정면을 옆으로 돌려 병사 몸통 윤곽에 채우고 팔 구멍을 그린 것(armor/pixbypix-cloth-armor-side-reference-1024.png)
+
+Edit this image. Do not redraw it differently. KEEP the outline shape, size, position and viewing angle exactly. KEEP the round arm hole exactly where it is and at the same size. CHANGE only the rendering: redraw it as clean, polished, cute game-icon art with a smooth thick dark outline.
+
+It is a humble padded cloth vest for a small cartoon soldier, seen from the side, facing right. No metal at all.
+- Body: quilted padded cloth in a flat LIGHT GREY, stitched in a large diamond pattern all the way around, front and back. The stitch lines are thin mid-grey lines with soft mid-grey shadows, never black. Matte and pale: an empty blank surface, no gem, no colour, no shine.
+- Arm hole: a round hole in the middle, dark and empty inside, edged with a rolled dull-brown cloth trim with a few big visible stitches.
+- A thin stitched seam line from the arm hole down to the belt.
+- Collar: a thick rolled dull-brown cloth collar at the top, tilted, its opening toward the right.
+- Belt: a simple brown rope around the bottom with its knot toward the right, and a narrow light-grey cloth hem below it.
+
+One piece only: no body, no head, no arms, no legs. Same dark background. No text, no labels.

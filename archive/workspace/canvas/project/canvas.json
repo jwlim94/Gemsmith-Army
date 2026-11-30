@@ -1,0 +1,282 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-11-22T07:59:08Z"
+ },
+ "title": "pixbypix 블록 컨셉 비교",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 880,
+   "h": 820,
+   "title": "A. 대장장이 판타지"
+  },
+  "Alchemy.dc.html": {
+   "x": 960,
+   "y": 0,
+   "w": 880,
+   "h": 820,
+   "title": "B. 연금술 · 마법 실험실"
+  },
+  "Arcade.dc.html": {
+   "x": 1920,
+   "y": 0,
+   "w": 880,
+   "h": 820,
+   "title": "C. 레트로 아케이드"
+  },
+  "Unified.dc.html": {
+   "x": 0,
+   "y": 940,
+   "w": 1240,
+   "h": 860,
+   "title": "D. 수정안 — 통일된 블록 + 속성 효과"
+  },
+  "Ruby.dc.html": {
+   "x": 1320,
+   "y": 940,
+   "w": 1400,
+   "h": 900,
+   "title": "E. 루비 블록 티어 시안"
+  },
+  "RubyStyles.dc.html": {
+   "x": 0,
+   "y": 1960,
+   "w": 1400,
+   "h": 960,
+   "title": "F. 루비 블록 스타일 3종 비교"
+  },
+  "GemSet.dc.html": {
+   "x": 1480,
+   "y": 1960,
+   "w": 1720,
+   "h": 1470,
+   "title": "G. 보석 블록 전체 세트 (크리스털)"
+  },
+  "GemSetV2.dc.html": {
+   "x": 1480,
+   "y": 3550,
+   "w": 1720,
+   "h": 1470,
+   "title": "H. 보석 블록 전체 세트 v2 (더 빛나는 전설)"
+  },
+  "GemSetV3.dc.html": {
+   "x": 3280,
+   "y": 3550,
+   "w": 1720,
+   "h": 1470,
+   "title": "I. 보석 블록 전체 세트 v3 (진한 색 + 반사)"
+  },
+  "SwordFrame.dc.html": {
+   "x": 3280,
+   "y": 1960,
+   "w": 1280,
+   "h": 1040,
+   "title": "J. 기본 검 틀 + 보석 블록"
+  },
+  "GemSword.dc.html": {
+   "x": 4640,
+   "y": 1960,
+   "w": 1480,
+   "h": 820,
+   "title": "K. 보석만으로 만든 검"
+  },
+  "Equipped.dc.html": {
+   "x": 6200,
+   "y": 1960,
+   "w": 1860,
+   "h": 840,
+   "title": "L. 병사가 보석 검을 든 모습"
+  },
+  "Seamless.dc.html": {
+   "x": 6200,
+   "y": 2920,
+   "w": 1860,
+   "h": 1200,
+   "title": "M. 전투에서는 경계 없이 이어지는 검"
+  },
+  "MiniSoldiers.dc.html": {
+   "x": 0,
+   "y": 3040,
+   "w": 1380,
+   "h": 1620,
+   "title": "N. 미니 병사 디자인"
+  },
+  "PixelTest.dc.html": {
+   "x": 0,
+   "y": 5100,
+   "w": 1600,
+   "h": 1120,
+   "title": "O. 픽셀 아트로 맞춘 병사와 검"
+  },
+  "BaseSoldier.dc.html": {
+   "x": 1680,
+   "y": 5100,
+   "w": 1960,
+   "h": 1560,
+   "title": "P. 기본 병사와 갈아입는 장비"
+  },
+  "BaseSoldierV2.dc.html": {
+   "x": 3720,
+   "y": 5100,
+   "w": 1960,
+   "h": 2060,
+   "title": "Q. 기본 병사 v2 (굵은 외곽선)"
+  },
+  "BaseSoldierV3.dc.html": {
+   "x": 5760,
+   "y": 5100,
+   "w": 1960,
+   "h": 2060,
+   "title": "R. 기본 병사 v3 (짤막하고 귀엽게)"
+  },
+  "BaseSoldierV4.dc.html": {
+   "x": 7800,
+   "y": 5100,
+   "w": 1960,
+   "h": 2060,
+   "title": "S. 기본 병사 v4 (비스듬히 서서 숨 쉬기)"
+  },
+  "SwordMotions.dc.html": {
+   "x": 7800,
+   "y": 7280,
+   "w": 1960,
+   "h": 1100,
+   "title": "T. 검 병사 동작 세트"
+  },
+  "SwordFrames.dc.html": {
+   "x": 9840,
+   "y": 5100,
+   "w": 1960,
+   "h": 2380,
+   "title": "U. 검 틀 4종 (티어별)"
+  },
+  "SwordFrames10.dc.html": {
+   "x": 11880,
+   "y": 5100,
+   "w": 1960,
+   "h": 2130,
+   "title": "V. 검 틀 8종 (최종안)"
+  },
+  "BowFrames.dc.html": {
+   "x": 13920,
+   "y": 5100,
+   "w": 1960,
+   "h": 2150,
+   "title": "W. 활 틀 8종 (초안)"
+  },
+  "StaffFrames.dc.html": {
+   "x": 15960,
+   "y": 5100,
+   "w": 1960,
+   "h": 2150,
+   "title": "X. 지팡이 틀 8종 (초안)"
+  },
+  "TowerMap.dc.html": {
+   "x": 18000,
+   "y": 5100,
+   "w": 1600,
+   "h": 1000,
+   "title": "Y. 지도 화면: 보석탑 단면도 (시안)"
+  },
+  "Forge.dc.html": {
+   "x": 18000,
+   "y": 6220,
+   "w": 1600,
+   "h": 1000,
+   "title": "Z. 대장간 화면: 세공사의 작업대 (시안)"
+  },
+  "RubyVein.dc.html": {
+   "x": 19680,
+   "y": 5100,
+   "w": 1600,
+   "h": 1000,
+   "title": "AA. 상세 지도: 루비 광맥 (시안)"
+  },
+  "DiamondVein.dc.html": {
+   "x": 19680,
+   "y": 6220,
+   "w": 1600,
+   "h": 1000,
+   "title": "AB. 상세 지도: 다이아 광맥 (시안)"
+  },
+  "RubyVein2.dc.html": {
+   "x": 21360,
+   "y": 5100,
+   "w": 1600,
+   "h": 1000,
+   "title": "AC. 루비 광맥 v2: 광산 단면식, 12칸, 독도체 (시안)"
+  },
+  "GemShapes.dc.html": {
+   "x": 21360,
+   "y": 6220,
+   "w": 1488,
+   "h": 1216,
+   "title": "AD. 보석 모양 6단계 × 8색 (AI 틀 + 코드 색)"
+  },
+  "GemTiers.dc.html": {
+   "x": 22928,
+   "y": 6220,
+   "w": 1488,
+   "h": 914,
+   "title": "AE. 네모 보석 등급 4단계 × 8색 (병사가 끼우는 보석)"
+  },
+  "GemSpecial.dc.html": {
+   "x": 22928,
+   "y": 7214,
+   "w": 1270,
+   "h": 990,
+   "title": "AF. 특수 보석 5종 × 등급 4단계 (초안)"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "Alchemy.dc.html",
+  "Arcade.dc.html",
+  "Unified.dc.html",
+  "Ruby.dc.html",
+  "RubyStyles.dc.html",
+  "GemSet.dc.html",
+  "GemSetV2.dc.html",
+  "GemSetV3.dc.html",
+  "SwordFrame.dc.html",
+  "GemSword.dc.html",
+  "Equipped.dc.html",
+  "Seamless.dc.html",
+  "MiniSoldiers.dc.html",
+  "PixelTest.dc.html",
+  "BaseSoldier.dc.html",
+  "BaseSoldierV2.dc.html",
+  "BaseSoldierV3.dc.html",
+  "BaseSoldierV4.dc.html",
+  "SwordMotions.dc.html",
+  "SwordFrames.dc.html",
+  "SwordFrames10.dc.html",
+  "BowFrames.dc.html",
+  "StaffFrames.dc.html",
+  "TowerMap.dc.html",
+  "Forge.dc.html",
+  "RubyVein.dc.html",
+  "DiamondVein.dc.html",
+  "RubyVein2.dc.html",
+  "GemShapes.dc.html",
+  "GemTiers.dc.html",
+  "GemSpecial.dc.html"
+ ],
+ "notes": {
+  "t": {
+   "x": 0,
+   "y": -300,
+   "text": "pixbypix 블록 아트 컨셉 3안",
+   "kind": "title1",
+   "maxW": 2800
+  }
+ },
+ "designSystems": []
+}
