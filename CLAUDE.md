@@ -29,19 +29,22 @@ archive/   Claude 웹 세션 전체 원본 보관본 (2026-11-30, 파일 5,569�
   tmp/                 중간 시도본, 미리보기
   gemsmith-army-archive-MANIFEST.csv   모든 파일의 경로, 크기, sha256, 원래 위치
 docs/      SOT.md(기획 원본), sot-images/(SOT 그림)
-game/      Unity 프로젝트 (아직 없음. Unity Hub로 여기에 만든다)
+game/      Unity 프로젝트 (2026-12-02 생성). Unity Hub로 연다. Library/ 등은 game/.gitignore로 제외
 ```
 - archive의 그림이 필요하면 **복사해서** game/ 등 작업 폴더로 가져와 쓴다. 원본은 그대로 둔다.
 - 무엇이 확정본인지는 SOT의 "확정" 표시가 기준이다. archive 안에는 확정본, 시도본, 레거시가 섞여 있다.
 - 큰 파일은 Git LFS로 관리한다 (.gitattributes 참고). 새 확장자(예: .psd, .wav, .fbx)를 쓰기 전에 `git lfs track`에 추가한다. 100MB 넘는 파일은 LFS 없이는 GitHub이 거부한다.
 
 ## 기술
-- 엔진: **Unity 6 LTS** (C#), 2D. 개인 무료 라이선스.
+- 엔진: **Unity 6.3 LTS (6000.3.29f1)** (C#), Universal 2D(URP) 템플릿. 개인 무료 라이선스. 에디터 버전을 바꿀 때는 먼저 상의한다.
+- Git은 저장소 루트(Gemsmith-Army)에서 관리한다. Unity의 GitHub 연결이나 Unity Version Control은 쓰지 않는다.
+- Assets 안의 파일을 옮기거나 이름을 바꿀 때는 Unity의 Project 창에서 한다(.meta의 ID로 연결됨). Claude가 그림을 넣을 때는 .meta 없이 넣고 Unity가 만들게 둔다.
+- 그림 가져오기 기준: Texture Type = Sprite, Sprite Mode = Single, 100 픽셀 = 1칸, 압축 None, 밉맵 없음.
 - 참고 시안: `archive/workspace/unity/GemsmithArmy/Assets/Gemsmith/` — 웹 세션에서 만든 세공 화면 1단계(보병 검 1자루, 보석 끼우기, 손맛 효과). 아직 Unity에서 실행 검증 안 됨. 처음부터 그대로 쓰지 말고, 원리를 배운 뒤 참고용으로 쓴다.
 - 웹 시안(HTML 세공 화면)의 그리기 방식: 빈 틀 + 영역 지도 + 부드러운 가장자리 + 등급 질감 4장을 픽셀 단위로 합침 ("이어진 결정"). SOT 4~5장, 11장 참고.
 
 ## 진행 순서 (SOT 11장)
-1. Unity 설치와 빈 프로젝트 (game/), 그림 한 장 띄우기
+1. Unity 설치와 빈 프로젝트 (game/), 그림 한 장 띄우기 — 끝남 2026-12-02
 2. 세공 화면 하나 (검 1자루, 보석 끼우기, 능력치)
 3. 병사 한 명 (리그 + 장비)
 4. 자동 전투 (손맛 몰빵: 이펙트, 소리, 화면 흔들림, 타격 멈춤)

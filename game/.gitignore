@@ -1,0 +1,78 @@
+# Unity 프로젝트(game/)용 .gitignore
+# 바탕: https://github.com/github/gitignore/blob/main/Unity.gitignore
+# 원칙: Assets/, Packages/, ProjectSettings/ 는 커밋. Unity 가 다시 만들 수 있는 것(Library 등)은 빼기.
+
+# --- Unity 가 자동으로 만드는 폴더 (지워도 다시 생김) ---
+.utmp/
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+*.log
+
+# --- 코드 편집기(VS Code, Rider, Visual Studio)가 만드는 파일 ---
+.vs/
+.vscode/
+.idea/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.DotSettings.user
+/[Aa]ssets/Plugins/Editor/JetBrains*
+ExportedObj/
+.gradle/
+
+# --- 위 파일들의 .meta ---
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# --- 빌드 결과물 ---
+*.apk
+*.aab
+*.app
+*.unitypackage
+*.unitypackage.meta
+crashlytics-build.properties
+
+# --- 크래시 / 테스트가 만드는 파일 ---
+sysinfo.txt
+mono_crash.*
+InitTestScene*.unity*
+/[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
+
+# --- Blender 백업 ---
+*.blend1
+*.blend1.meta
+
+# --- Addressables / Visual Scripting 이 자동으로 만드는 것 ---
+/ServerData
+/[Aa]ssets/StreamingAssets/aa*
+/[Aa]ssets/AddressableAssetsData/link.xml*
+/[Aa]ssets/Addressables_Temp*
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+/[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Flow/UnitOptions.db
+/[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Flow/UnitOptions.db.meta
+/[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Core/Property Providers
+/[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Core/Property Providers.meta
+
+# --- macOS ---
+.DS_Store
